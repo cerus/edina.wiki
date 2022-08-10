@@ -1,7 +1,7 @@
 # Stdlib Documentation Index
 
-- [stdlib/debug](stdlib/debug)
-- [stdlib/io/std](stdlib/io/std)
-- [stdlib/math/ints](stdlib/math/ints)
-- [stdlib/stack](stdlib/stack)
-- [stdlib/strings](stdlib/strings)
+- [stdlib/debug](debug)
+- [std](io/std)
+- [ints](math/ints)
+- [stdlib/stack](stack)
+- [stdlib/strings](strings)
