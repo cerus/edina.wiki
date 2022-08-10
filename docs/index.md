@@ -1,4 +1,4 @@
-# Index
+# Stdlib Documentation Index
 
 - [stdlib/debug](debug)
 - [stdlib/io/std](io/std)
