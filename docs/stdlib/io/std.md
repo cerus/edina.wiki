@@ -1,4 +1,4 @@
-# /mnt/nvme/Development/IntelliJ/Workspace/edina/stdlib/io/std.edina
+# /stdlib/io/std.edina
 
 | Routine | Visibility |
 | --- | --- |
