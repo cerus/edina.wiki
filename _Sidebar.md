@@ -1,2 +1,2 @@
 - [Home](https://github.com/cerus/edina/wiki)
-- [Stdlib Docs](https://github.com/cerus/edina/wiki)
+- [Stdlib Docs](https://github.com/cerus/edina/wiki/index)
